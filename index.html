@@ -12,16 +12,24 @@
         }
         .hero{
             min-height: calc(100vh - 55px);
+            padding-top: 33px;
         }
         section{
             scroll-margin-top: 55px;
+        }
+
+       
+
+  
+        #about{
+            text-align: center;
         }
     </style>
 </head>
 <body>
     <nav class="navbar navbar-expand-sm bg-dark navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="#home">Abderrahim</a>
+            <a class="navbar-brand" href="#home"><i class="fa-solid fa-code" style="color: rgb(116, 192, 252);"></i> Abderrahim</a>
             <button class="navbar-toggler"
             data-bs-toggle="collapse"
             data-bs-target="#demo"
@@ -41,11 +49,11 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-sm-6">
-                    <h1>Hi, I'm Abderrahim </h1>
-                    <h4>Full Stack Web Developer</h4>
-                    <p>I build modern, responsive websites using HTML, CSS, JAVASCRIPT, REACT, BOOTSTRAP and PYTHON with DJANGO</p>
-                    <div>
-                        <a class="btn btn-lg btn-primary" href="#project">View My Projects</a>
+                    <h1>Hi, I'm <span class="text-primary">Abderrahim</span> </h1>
+                    <h4 class="pt-3">Full Stack Web Developer</h4>
+                    <p class="fw-bold pt-3">I build modern, responsive websites using HTML, CSS, JAVASCRIPT, REACT, BOOTSTRAP and PYTHON with DJANGO</p>
+                    <div class="p-4">
+                        <a class="btn btn-lg btn-primary me-3 m-2" href="#project">View My Projects</a>
                         <a class="btn btn-lg btn-outline-danger" href="#project">Contact Me</a>
                     </div>
                 </div>
@@ -55,10 +63,28 @@
             </div>
         </div>
     </section>
-    <section id="about">about</section>
+    <section id="about">
+        <div class="container">
+            <h1 class="text-center p-5">About Me</h1>
+            <div class="row align-items-center">
+                <div class="col-sm-8">
+                    <p>Hi, I'm Abderrahim, a passionate web developer who enjoys creating modern, responsive, and user-friendly websites.</p>
+                    <p>I focus on building clean designs and functional web experiences that combine creativity with technology. I'm always learning new skills, exploring modern technologies, and improving my ability to turn ideas into reality.</p>
+                    <p>My goal is to create websites that look great, work smoothly, and provide a great experience for every user.</p>
+                    <div class="text-center ">
+                        <a class="btn btn-primary m-2" href="">Download My CV</a>
+                        <a class="btn btn-primary" href="">View My Projects</a>
+                    </div>
+                </div>
+                <div class="col-sm-4 mt-3">
+                    <img src="./images/about1.png" class="img-fluid rounded-circle img-about" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
     <section id="project">projects</section>
-    <section id="service"></section>
-    <section id="contact"></section>
+    <section id="service">Services</section>
+    <section id="contact">Contact</section>
 
 
 
